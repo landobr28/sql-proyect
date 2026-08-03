@@ -61,4 +61,4 @@ Las contribuciones son bienvenidas. Por favor, abra un 'issue' o envíe un 'pull
 Este proyecto está bajo la Licencia MIT. Consulte el archivo `LICENSE` para más detalles.
 
 ## Contacto
-[Tu Nombre] - [Tu Correo Electrónico] - [Tu Perfil de LinkedIn (Opcional)]
+Orlando Barcena - laando59969@gmail.com 
